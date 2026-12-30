@@ -13,6 +13,9 @@ const CACHE = 'shootit-dev'
 const SHELL = [
   './',
   './index.html',
+  './transfer.html',
+  './transfer.js',
+  './transfer.css',
   './app.css',
   './app.js',
   './game.js',
