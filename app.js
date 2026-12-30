@@ -1,6 +1,10 @@
 // wiring only: menu, screens, progress, share, install, update. the rules
 // live in sim.js, the levels in levels.js, the drawing in game.js/art.js.
 import { dailySeed } from './seed.js'
+document.getElementById('game-files')?.addEventListener('click', event => {
+  event.preventDefault()
+  location.replace('/transfer.html')
+})
 import { LEVEL_COUNT, WORLD_SIZE, WORLD_COUNT, levelFor, seedLevel } from './levels.js'
 import { themeForWorld, THEMES } from './art.js'
 import { createGame } from './game.js'
